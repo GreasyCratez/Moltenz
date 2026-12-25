@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "moltenz",
+  "kind": "effect",
+  "style": "distortion",
+  "family": "Drive",
+  "tags": ["saturation", "heavy", "eq", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "distortion", "stereo"],
+  "vst3": "Fx|Distortion"
+}

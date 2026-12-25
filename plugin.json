@@ -1,0 +1,47 @@
+{
+  "name": "Moltenz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Mltn",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "MOLTENZ",
+  "knobs": [
+    {
+      "parameter": 6,
+      "label": "Dist"
+    },
+    {
+      "parameter": 4,
+      "label": "Middle"
+    },
+    {
+      "parameter": 5,
+      "label": "Mid Freq"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Low"
+    },
+    {
+      "parameter": 2,
+      "label": "High"
+    },
+    {
+      "parameter": 9,
+      "label": "Gate"
+    }
+  ],
+  "file32": "VST/moltenz-arm32.so",
+  "file64": "VST/moltenz-arm64.so",
+  "description": "A high-gain metal distortion modelled stage by stage: the mid hump before the gain, a hard silicon clipper, two huge fixed peaks and a three-band EQ with a sweepable middle. Tight, Gate, clean Sub Blend for 808s, Blend and a circuit-bent BENT page. Stereo.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
